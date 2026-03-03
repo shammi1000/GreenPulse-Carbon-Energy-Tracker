@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#DFF7FF"/>
+      <stop offset="1" stop-color="#E7D9FF"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.78"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000" flood-opacity="0.20"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F7FAF8"/>
+  <rect x="60" y="60" width="1080" height="600" rx="36" fill="url(#bg)" filter="url(#shadow)"/>
+
+  <g transform="translate(110 130)">
+    <text x="0" y="0" font-family="Inter, Segoe UI, Roboto, Arial" font-size="44" font-weight="900" fill="#0B1411">Insights</text>
+    <text x="0" y="38" font-family="Inter, Segoe UI, Roboto, Arial" font-size="22" font-weight="600" fill="#0B1411" opacity="0.75">Breakdown by category + green software checks</text>
+
+    <g transform="translate(0 70)">
+      <rect x="0" y="0" width="980" height="190" rx="24" fill="url(#card)"/>
+      <rect x="28" y="28" width="220" height="18" rx="9" fill="#0B1411" opacity="0.18"/>
+      <rect x="28" y="62" width="420" height="34" rx="12" fill="#0B1411" opacity="0.22"/>
+      <rect x="28" y="112" width="520" height="16" rx="8" fill="#0B1411" opacity="0.16"/>
+      <rect x="28" y="140" width="460" height="16" rx="8" fill="#0B1411" opacity="0.12"/>
+
+      <g transform="translate(720 38)">
+        <circle cx="70" cy="70" r="70" fill="#0B1411" opacity="0.08"/>
+        <path d="M40 80c20-42 52-60 92-56" fill="none" stroke="#0B1411" stroke-width="10" stroke-linecap="round" opacity="0.20"/>
+        <circle cx="40" cy="60" r="8" fill="#0B1411" opacity="0.24"/>
+      </g>
+    </g>
+
+    <g transform="translate(0 285)">
+      <rect x="0" y="0" width="475" height="240" rx="24" fill="url(#card)"/>
+      <rect x="26" y="28" width="180" height="18" rx="9" fill="#0B1411" opacity="0.16"/>
+      <rect x="26" y="62" width="360" height="16" rx="8" fill="#0B1411" opacity="0.12"/>
+      <rect x="26" y="96" width="310" height="16" rx="8" fill="#0B1411" opacity="0.10"/>
+      <rect x="26" y="150" width="210" height="44" rx="22" fill="#0B1411" opacity="0.10"/>
+    </g>
+
+    <g transform="translate(505 285)">
+      <rect x="0" y="0" width="475" height="240" rx="24" fill="url(#card)"/>
+      <rect x="26" y="28" width="220" height="18" rx="9" fill="#0B1411" opacity="0.16"/>
+      <rect x="26" y="62" width="340" height="16" rx="8" fill="#0B1411" opacity="0.12"/>
+      <rect x="26" y="96" width="300" height="16" rx="8" fill="#0B1411" opacity="0.10"/>
+      <rect x="26" y="150" width="240" height="44" rx="22" fill="#0B1411" opacity="0.10"/>
+    </g>
+  </g>
+
+  <g transform="translate(90 640)">
+    <text x="0" y="0" font-family="Inter, Segoe UI, Roboto, Arial" font-size="18" font-weight="700" fill="#0B1411" opacity="0.70">GreenPulse • Carbon &amp; Energy Tracker</text>
+    <text x="0" y="26" font-family="Inter, Segoe UI, Roboto, Arial" font-size="14" fill="#0B1411" opacity="0.55">Placeholder screenshot (SVG) for README preview.</text>
+  </g>
+</svg>
